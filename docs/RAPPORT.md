@@ -331,7 +331,7 @@ Environnement : VM Ubuntu 24.04 à 2 cœurs virtuels, Python 3.13.18, `cryptogra
 | Validateur naïf | 200 | 100 % |
 | Validateur corrigé | 0 | 0 % |
 
-![Temps de validation selon la taille de la CRL](figures/crl-validation.png)
+
 
 ### 6.3 Interprétation
 
